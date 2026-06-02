@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Подземелье: Сокровище потерянной шахты</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="game-wrapper">
+    <header class="game-header">
+      <h1>Подземелье</h1>
+      <p class="subtitle">Сокровище потерянной шахты</p>
+    </header>
+
+    <div class="hud">
+      <div class="hud-item">
+        <span class="hud-label">Ключи</span>
+        <span id="keys-display" class="hud-value">0 / 3</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">Жизни</span>
+        <span id="lives-display" class="hud-value">❤️❤️❤️</span>
+      </div>
+    </div>
+
+    <canvas id="game-canvas" width="480" height="480" aria-label="Игровое поле"></canvas>
+
+    <p class="hint">Стрелки — ходить · Собери 3 ключа и доберись до сундука</p>
+
+    <div id="message-overlay" class="message-overlay hidden" role="alert">
+      <p id="message-text"></p>
+      <button id="restart-btn" type="button">Играть снова</button>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
